@@ -1,0 +1,51 @@
+question,answer
+What is artificial intelligence?,Artificial Intelligence is the field of creating systems that can perform tasks requiring human-like intelligence.
+What is AI?,AI stands for Artificial Intelligence and enables computers to perform intelligent tasks.
+Explain artificial intelligence,"Artificial Intelligence allows machines to simulate human intelligence such as learning, reasoning and decision making."
+What does AI mean?,"AI means Artificial Intelligence, a technology that enables machines to perform intelligent tasks."
+What is machine learning?,Machine Learning is a branch of AI where computers learn patterns from data.
+Explain machine learning,Machine Learning allows systems to learn from examples and improve their predictions without explicit programming.
+What is ML?,"ML stands for Machine Learning, a method that allows computers to learn from data."
+How does machine learning work?,Machine Learning works by training algorithms on data to identify patterns and make predictions.
+What is deep learning?,Deep Learning is a subset of machine learning that uses multi-layer neural networks.
+Explain deep learning,Deep Learning uses neural networks with multiple layers to learn complex patterns from large datasets.
+What are neural networks?,Neural networks are computing models inspired by the structure of the human brain.
+What is a neural network?,A neural network consists of connected computational units called neurons that learn patterns from data.
+What is Python?,Python is a high-level programming language known for its simple and readable syntax.
+Why is Python popular?,Python is popular because it is easy to learn and has many powerful libraries.
+What is Python used for?,"Python is used for web development, automation, data science, AI, machine learning and many other tasks."
+Is Python good for AI?,"Yes, Python is widely used for AI because of libraries such as Scikit-learn, TensorFlow and PyTorch."
+What is data science?,"Data Science is a field that uses statistics, programming and data analysis to extract useful insights."
+Explain data science,"Data Science combines programming, statistics and domain knowledge to understand and analyze data."
+What does a data scientist do?,A data scientist analyzes data and builds models to discover patterns and support decision making.
+What is data analysis?,"Data analysis is the process of examining data to find useful information, trends and patterns."
+What is a dataset?,A dataset is a structured collection of data used for analysis or machine learning.
+What is a database?,"A database is an organized collection of information that can be stored, managed and retrieved."
+What is SQL?,SQL is a language used to communicate with and manage relational databases.
+What is machine learning training?,Machine learning training is the process of teaching a model using historical data.
+What is supervised learning?,Supervised learning trains a model using labeled examples where the correct output is known.
+Explain supervised learning,Supervised learning learns a mapping between input data and known target labels.
+What is unsupervised learning?,Unsupervised learning finds patterns or structures in data without labeled outputs.
+Explain unsupervised learning,Unsupervised learning discovers hidden patterns in data without predefined labels.
+What is classification?,Classification is a machine learning task that predicts categories or classes.
+What is regression?,Regression is a machine learning task that predicts continuous numerical values.
+What is natural language processing?,Natural Language Processing is a field of AI that enables computers to process and understand human language.
+What is NLP?,NLP stands for Natural Language Processing and focuses on understanding and processing text and speech.
+Explain natural language processing,"Natural Language Processing allows computers to analyze, understand and generate human language."
+What is computer vision?,Computer Vision is a field of AI that enables computers to understand images and videos.
+What is CV in AI?,"CV in AI usually means Computer Vision, which focuses on understanding visual information."
+Explain computer vision,"Computer Vision uses algorithms to identify objects, patterns and information in images and videos."
+What is a chatbot?,A chatbot is a software system that communicates with users through text or voice.
+How does a chatbot work?,A chatbot processes user input and generates or retrieves an appropriate response.
+What is an AI model?,An AI model is a trained computational system that learns patterns from data to make predictions or decisions.
+What is model training?,Model training is the process of adjusting a machine learning model using data so it can make accurate predictions.
+What is model evaluation?,Model evaluation measures how well a trained model performs on data it has not seen during training.
+What is accuracy in machine learning?,Accuracy is the proportion of correct predictions among all predictions.
+What is precision?,Precision measures how many predicted positive results are actually positive.
+What is recall?,Recall measures how many actual positive cases are correctly identified by the model.
+What is F1 score?,F1 score is the harmonic mean of precision and recall.
+How can I learn AI?,"To learn AI, start with Python, mathematics, data handling and basic machine learning concepts."
+How should I start machine learning?,"To start machine learning, learn Python, NumPy, Pandas, visualization and basic supervised learning algorithms."
+What programming language is best for AI?,Python is one of the most widely used programming languages for AI and machine learning.
+What tools are used in AI?,"Common AI tools include Python, Scikit-learn, TensorFlow, PyTorch, Pandas and NumPy."
+What is scikit learn?,"Scikit-learn is a Python library that provides tools for machine learning, preprocessing and model evaluation."
